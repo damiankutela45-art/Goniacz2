@@ -1,0 +1,13 @@
+name: Goniacz
+version: '1.0'
+main: pl.goniacz.Goniacz
+api-version: '26.3'
+depend: [Citizens]
+commands:
+  goniacz:
+    description: Steruje botem SecretKiller
+    usage: /goniacz <spawn|on|stop>
+    permission: goniacz.use
+permissions:
+  goniacz.use:
+    default: op
